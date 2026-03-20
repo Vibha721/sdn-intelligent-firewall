@@ -1,0 +1,21 @@
+# environments
+venv/
+ryu-env/
+
+# dataset
+dataset/
+
+# python cache
+__pycache__/
+*.pyc
+
+# logs and runtime files
+*.log
+*.json
+
+# machine learning models
+*.joblib
+
+# generated outputs
+*.png
+*.csv

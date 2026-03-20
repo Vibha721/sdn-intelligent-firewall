@@ -1,0 +1,14 @@
+MODEL ACCURACY: 0.9690746197577165
+
+              precision    recall  f1-score   support
+
+      BENIGN       0.99      0.91      0.95     10000
+         Bot       0.61      0.98      0.75       393
+  BruteForce       0.90      0.97      0.94      2767
+    DoS/DDoS       0.98      0.99      0.99     10000
+    PortScan       1.00      1.00      1.00     10001
+   WebAttack       0.71      0.92      0.80       436
+
+    accuracy                           0.97     33597
+   macro avg       0.86      0.96      0.90     33597
+weighted avg       0.97      0.97      0.97     33597
